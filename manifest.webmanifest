@@ -1,0 +1,18 @@
+{
+  "name": "慢慢说英语 - 每天 5 个词",
+  "short_name": "慢慢说英语",
+  "description": "每天学习五个常用英语单词和短句。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7f2",
+  "theme_color": "#f5f7f2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
